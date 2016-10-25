@@ -1,0 +1,3 @@
+#Descrição do Auto Class
+
+### Primeiramente, o Auto Class realiza uma segmentação da imagem. Nesta etapa da classificação é utilizado o algoritmo de segmentação "i. segment" implementado no SIG GRASS 7. O i. segment agrupa pixels com valores de nível de cinza semelhantes em uma mesma área/região. Os parâmetros mais importantes neste algoritmo e que devem ser informados pelo usuário são o threshold e o minsize. O threshold varia entre 0 a 1, sendo que quando o threshold é definido como 0 somente serão agrupados segmentos iguais. Para threshold com valor igual a 1 todos os segmentos serão agrupados.
