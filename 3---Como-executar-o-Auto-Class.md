@@ -9,6 +9,16 @@ Figura 1
 ###Passo 3
 Criar um banco de dados no GRASS 7, sendo que a primeira etapa é definir o diretório que será criado o banco de dados, depois é necessário definir um nome e o sistema de projeção do projeto que será criado pelo GRASS. A Figura 2 ilustra estas etapas no GRASS e quais parâmetros o usuário deve definir para que o banco de dados e o projeto sejam criados com sucesso.
 
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura1_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura2_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura3_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura4_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura5_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura6_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura7_passo2.png)
+![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/figura8_passo2.png)
+
+
 
 
 
