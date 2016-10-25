@@ -1,0 +1,4 @@
+Para utilizar o Auto Class será necessário fazer o download de dois softwares, sendo eles o GRASS-GIS versão WinGRASS-7.0.0-1-Setup.exe e o programa R-2.15.3. Os dois softwares podem ser obtidos a partir dos links:
+"http://grass.osgeo.org/grass70/binary/mswindows/native/" e "http://cran.r-project.org/bin/windows/base/old/2.15.3/".
+Entretanto, para a utilização do Auto Class é indispensável que a instalação dos softwares WinGRASS-7.0.0-1-Setup.exe e R-2.15.3, seja realizada no modo "default" e que, as pastas de instalação não sejam alteradas para evitar qualquer erro na execução do classificador.
+Para utilizar o pacote é necessário descompactar o arquivo ".zip" que tem o executável do classificador e os demais arquivos necessários para que o programa possa ser executado	 com sucesso. O arquivo deverá ser descompactado no diretório C:\.
