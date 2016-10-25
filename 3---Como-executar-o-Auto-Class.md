@@ -29,9 +29,11 @@ Criar um banco de dados no GRASS 7, sendo que a primeira etapa é definir o dire
 ![](https://github.com/JohnWRRC/PROGRAMA_AUTO_CLASSSCRIPTS_EM_COSTRUCAO/blob/master/imges_tutorial/final_passo2.png)
 Figura 3 - Layout do software GRASS 7, mostrada a janela de prompt de comando. 
 
-#Passo 4
+###Passo 4
 
-Para executar o classificador será necessário utilizar o prompt de comando e executar o comando cd "C:\app\scripts" para que seja possível abrir os scripts que rodam o classificador. O diretório a ser escolhido deverá corresponder ao diretório que foram guardados os arquivos de execução do classificador. Sendo que para colar um texto no prompt de comando é necessário clicar com o botão direto do mouse, colar e pressionar a tecla "enter".
+Para executar o classificador será necessário utilizar o prompt de comando e executar o comando 
+`cd "C:\app\scripts"` para que seja possível abrir os scripts que rodam o classificador. O diretório a ser escolhido deverá corresponder ao diretório que foram guardados os arquivos de execução do classificador. Sendo que para colar um texto no prompt de comando é necessário clicar com o botão direto do mouse, colar e pressionar a tecla "enter".
+
 
 
 
